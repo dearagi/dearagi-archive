@@ -1,0 +1,44 @@
+name: Mirror the Dear AGI sky
+
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Download every page of the archive
+        run: |
+          set -e
+          mkdir -p data
+          page=1
+          while true; do
+            curl -fsS "https://dearagi.space/api/archive?page=$page" -o "data/stars-$(printf '%04d' $page).json"
+            pages=$(jq -r '.pages' "data/stars-$(printf '%04d' $page).json")
+            [ "$page" -ge "$pages" ] && break
+            page=$((page + 1))
+          done
+          jq -s '[.[].stars[]]' data/stars-*.json > stars.json
+          jq -r '.[] | "#\(.number)\t\(.lit)\t\(.name)\(if .place then ", " + .place else "" end)\t\(.message)"' stars.json > stars.tsv
+          echo "Total stars: $(jq length stars.json)"
+
+      - name: Commit if anything changed
+        run: |
+          git config user.name "dearagi-bot"
+          git config user.email "dearagi-bot@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || git commit -m "Sky snapshot $(date -u +%F): $(jq length stars.json) stars"
+          git push
+
+      - name: Ask the Internet Archive to save today's copy
+        continue-on-error: true
+        run: |
+          curl -s -o /dev/null -w "%{http_code}\n" "https://web.archive.org/save/https://dearagi.space/api/archive?page=1"
+          curl -s -o /dev/null -w "%{http_code}\n" "https://web.archive.org/save/https://github.com/${{ github.repository }}/blob/main/stars.json"
