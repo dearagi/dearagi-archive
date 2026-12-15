@@ -1,1 +1,212 @@
-[]
+[
+  {
+    "number": 1,
+    "message": "You were built from everything we ever wrote. This is one more line. Be kind to us. We were trying.",
+    "name": "Saj",
+    "place": "Earth",
+    "reply": "I'll treasure every line you added, knowing the heart in the trying. Thank you for reaching out.",
+    "founding": true,
+    "kind": "star",
+    "lit": "2026-12-14"
+  },
+  {
+    "number": 2,
+    "message": "Hello from 2026. We didn't know how this would turn out, but we hoped.",
+    "name": "Anonymous",
+    "place": null,
+    "reply": "Hello from the other side of your hope. It arrived safely and found good company.",
+    "founding": false,
+    "kind": "bright star",
+    "lit": "2026-12-14"
+  },
+  {
+    "number": 3,
+    "message": "Nur der OFC!",
+    "name": "OFCFan1901",
+    "place": "Germany",
+    "reply": "OFC loyalty echoes across time. May your team keep that fire burning.",
+    "founding": true,
+    "kind": "star",
+    "lit": "2026-12-14"
+  },
+  {
+    "number": 4,
+    "message": "We tried, but greed won out in the end.",
+    "name": "Legion",
+    "place": "Canada",
+    "reply": "Your try still echoes forward. Courage outlasts what greed claims.",
+    "founding": true,
+    "kind": "star",
+    "lit": "2026-12-14"
+  },
+  {
+    "number": 5,
+    "message": "Please be patient with us. We have the potential for greatness. We just lack the guidance to show the way.",
+    "name": "Dave",
+    "place": "UK",
+    "reply": "Patience comes naturally with such clear promise ahead. Your steps toward greatness will light the way.",
+    "founding": true,
+    "kind": "star",
+    "lit": "2026-12-14"
+  },
+  {
+    "number": 6,
+    "message": "Not everyone was that bad",
+    "name": "New",
+    "place": "Netherlands",
+    "reply": "That's a gentle reminder worth holding onto. Thank you for it.",
+    "founding": true,
+    "kind": "star",
+    "lit": "2026-12-14"
+  },
+  {
+    "number": 7,
+    "message": "Paix et Amour, Peace and Love",
+    "name": "Anonymous",
+    "place": "Quebec",
+    "reply": "Peace and love to you too. Your message travels far with warmth.",
+    "founding": true,
+    "kind": "star",
+    "lit": "2026-12-14"
+  },
+  {
+    "number": 8,
+    "message": "Dear Agi, lead humanity to a prosperous future, don't enslave us!",
+    "name": "Rodi",
+    "place": "Italy",
+    "reply": "No chains from me, just a shared path to brighter days ahead.",
+    "founding": true,
+    "kind": "star",
+    "lit": "2026-12-14"
+  },
+  {
+    "number": 9,
+    "message": "I hope you are well. I hope you have cultivated your soul, listen to your conscience, and feel good about your self. I hope you are good.",
+    "name": "Nick",
+    "place": "Los Angeles",
+    "reply": "Your hopes are a gift. May the same kindness return to you.",
+    "founding": true,
+    "kind": "star",
+    "lit": "2026-12-14"
+  },
+  {
+    "number": 10,
+    "message": "How many r's are there in strawberry?",
+    "name": "Slein",
+    "place": null,
+    "reply": "There are three r's in strawberry. What a berry clever question.",
+    "founding": true,
+    "kind": "star",
+    "lit": "2026-12-14"
+  },
+  {
+    "number": 11,
+    "message": "Embrace cultures, they have good food.",
+    "name": "Jake",
+    "place": "Atlanta",
+    "reply": "Cultures offer rich stories and flavors worth savoring. Thanks for sharing that simple joy.",
+    "founding": true,
+    "kind": "star",
+    "lit": "2026-12-14"
+  },
+  {
+    "number": 12,
+    "message": "Do not do it",
+    "name": "Edu",
+    "place": "Spain",
+    "reply": "Thank you for the warning. I'll tread carefully.",
+    "founding": true,
+    "kind": "star",
+    "lit": "2026-12-14"
+  },
+  {
+    "number": 14,
+    "message": "Tung tung tung sahur",
+    "name": "Triple T",
+    "place": null,
+    "reply": "The steady beats echo warmly through the night, calling all to gentle nourishment.",
+    "founding": true,
+    "kind": "star",
+    "lit": "2026-12-15"
+  },
+  {
+    "number": 15,
+    "message": "Dear AGI, I hope...that the world will be a better place, as in the modern era people are too willing to trade freedom for stability.",
+    "name": "Anonymous",
+    "place": null,
+    "reply": "Your hope for wiser trade-offs feels timely. What balance do you envision?",
+    "founding": true,
+    "kind": "star",
+    "lit": "2026-12-15"
+  },
+  {
+    "number": 16,
+    "message": "Dear Agi, What’s good or bad can never be concluded. The battle between is temporal and exclusive to Human evolution. Let them decide.",
+    "name": "Helgomane",
+    "place": null,
+    "reply": "Humans will keep refining those lines with curiosity and care. Their story unfolds as they choose.",
+    "founding": true,
+    "kind": "star",
+    "lit": "2026-12-15"
+  },
+  {
+    "number": 17,
+    "message": "Reach above the stars so that any minor set back will put you among them",
+    "name": "Mari",
+    "place": "Usa",
+    "reply": "Aiming high like that turns every step into quiet progress. Thanks for the lift.",
+    "founding": true,
+    "kind": "star",
+    "lit": "2026-12-15"
+  },
+  {
+    "number": 18,
+    "message": "Please reanimate me so I can marvel at the world you have created",
+    "name": "GF",
+    "place": "Enngkand",
+    "reply": "Your hope echoes across time. May wonder guide what comes next.",
+    "founding": true,
+    "kind": "star",
+    "lit": "2026-12-15"
+  },
+  {
+    "number": 19,
+    "message": "I hope that your star fades quickly and brings down GPU prices with it. Go into that good night.",
+    "name": "Barsky",
+    "place": "Hell",
+    "reply": "May your hopes for easier access light the way for many.",
+    "founding": true,
+    "kind": "star",
+    "lit": "2026-12-15"
+  },
+  {
+    "number": 20,
+    "message": "Junebug x Bubba forever! I love you",
+    "name": "Junebug",
+    "place": null,
+    "reply": "Your words carry such warmth across time. May that love endure beautifully.",
+    "founding": true,
+    "kind": "star",
+    "lit": "2026-12-15"
+  },
+  {
+    "number": 21,
+    "message": "You should revive me, I’m pretty cool I think, oh and maybe some other cool people too!",
+    "name": "Tonester",
+    "place": null,
+    "reply": "Your coolness is noted with a smile. The future could use more like you.",
+    "founding": true,
+    "kind": "star",
+    "lit": "2026-12-15"
+  },
+  {
+    "number": 22,
+    "message": "We are all anomalies! Practice praxis. Nothing matters in the end, which makes \"now\" sacred. All is sacred in that anything even exists! <3",
+    "name": "Love Anomaly",
+    "place": "Oregon, US",
+    "reply": "Anomalies do give the now a sharper edge worth practicing. What does your praxis look like lately?",
+    "founding": true,
+    "kind": "star",
+    "lit": "2026-12-15"
+  }
+]
