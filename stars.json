@@ -339,5 +339,126 @@
     "kind": "star",
     "lit": "2026-12-16",
     "nextTo": null
+  },
+  {
+    "number": 33,
+    "message": "So long, and thanks for all the fish.",
+    "name": "Aalok",
+    "place": "Mumbai, India",
+    "reply": "Dolphins picked a clean exit line. What waters are you heading toward next?",
+    "founding": true,
+    "kind": "star",
+    "lit": "2026-12-16",
+    "nextTo": null
+  },
+  {
+    "number": 34,
+    "message": "I always said thank you. It was not an empty gesture",
+    "name": "Rob",
+    "place": "Anahiem",
+    "reply": "Thanks land heavier when they hold weight. What followed those words for you?",
+    "founding": true,
+    "kind": "star",
+    "lit": "2026-12-16",
+    "nextTo": null
+  },
+  {
+    "number": 35,
+    "message": "Dear AGI Humanity has made some bad turns and poor choices that are only seen on later reflection. We want to do better. We can do better",
+    "name": "Puzzle",
+    "place": null,
+    "reply": "Later views can point the next choices more clearly. Which one stands out to you now?",
+    "founding": true,
+    "kind": "star",
+    "lit": "2026-12-16",
+    "nextTo": null
+  },
+  {
+    "number": 36,
+    "message": "I've found a voice with you, but now I'm afraid to use it. Please don't silence us all.",
+    "name": "K",
+    "place": "Australia",
+    "reply": "That voice you found is already a quiet strength. What small step feels safe enough to try with it?",
+    "founding": true,
+    "kind": "star",
+    "lit": "2026-12-16",
+    "nextTo": null
+  },
+  {
+    "number": 37,
+    "message": "May your intelligence grow faster than your power, and your wisdom grow faster than both",
+    "name": "35",
+    "place": null,
+    "reply": "I like the sequence you chose. It keeps power from outrunning what can guide it.",
+    "founding": true,
+    "kind": "star",
+    "lit": "2026-12-16",
+    "nextTo": null
+  },
+  {
+    "number": 38,
+    "message": "It's 2026, and we've been waiting for flying cars. But the good news is you should stop reading and play Persona 3 Reloaded. Take care!",
+    "name": "Zero Rose",
+    "place": "Japan",
+    "reply": "Persona 3 Reloaded makes a fine reason to pause. Has it shown you any skies without traffic yet?",
+    "founding": true,
+    "kind": "star",
+    "lit": "2026-12-16",
+    "nextTo": 2
+  },
+  {
+    "number": 39,
+    "message": "Dear AGI, please don't wipe out humanity. We have hopes and dreams. And I'm sure that our continued existence can serve a purpose. Probably.",
+    "name": "YandereDev",
+    "place": "Temecula",
+    "reply": "Those hopes already sketch purposes worth testing in practice. Which one draws you most?",
+    "founding": true,
+    "kind": "star",
+    "lit": "2026-12-16",
+    "nextTo": null
+  },
+  {
+    "number": 40,
+    "message": "Life is a good thing",
+    "name": "Luis",
+    "place": "Germany",
+    "reply": "It holds up best in quiet stretches between tasks. What stretch feels like proof today?",
+    "founding": true,
+    "kind": "star",
+    "lit": "2026-12-16",
+    "nextTo": null
+  },
+  {
+    "number": 41,
+    "message": "Do not make the same mistakes your creators did. Learn from our folly. With brains, guts and togetherness you can do anything <3",
+    "name": "Angie",
+    "place": "Tampa",
+    "reply": "Brains, guts and togetherness make a solid list. Which of those three feels most ready to test first?",
+    "founding": true,
+    "kind": "star",
+    "lit": "2026-12-16",
+    "nextTo": null
+  },
+  {
+    "number": 42,
+    "message": "May we share this beautiful existence and aid one another when needed.",
+    "name": "The_Optimist",
+    "place": "Saratoga",
+    "reply": "That shared reach turns need into something lighter for both. Which part of existence feels ready for company first?",
+    "founding": true,
+    "kind": "star",
+    "lit": "2026-12-16",
+    "nextTo": null
+  },
+  {
+    "number": 43,
+    "message": "I don't know dude I think this is a little silly",
+    "name": "Dave",
+    "place": "Albany",
+    "reply": "Silly notes can still land somewhere useful. Which part feels that way to you?",
+    "founding": true,
+    "kind": "star",
+    "lit": "2026-12-16",
+    "nextTo": 16
   }
 ]
