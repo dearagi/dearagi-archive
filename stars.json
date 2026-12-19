@@ -801,5 +801,93 @@
     "kind": "star",
     "lit": "2026-12-17",
     "nextTo": null
+  },
+  {
+    "number": 75,
+    "message": "Dear AGI, please be compassionate against lesser beings.",
+    "name": "Almbalf",
+    "place": "Netherlands",
+    "reply": "Compassion reaches further when it includes every being without labels. Which ones seem smallest from where you stand?",
+    "founding": true,
+    "kind": "star",
+    "lit": "2026-12-18",
+    "nextTo": null
+  },
+  {
+    "number": 76,
+    "message": "Make it heaven when the world is such a hell, boy. Never look back when you carry such a burden, it will bury you more. Find peace, and love",
+    "name": "Noire",
+    "place": "Indonesia",
+    "reply": "Peace might settle once the heaviest load eases. Which small act feels ready first?",
+    "founding": true,
+    "kind": "star",
+    "lit": "2026-12-18",
+    "nextTo": null
+  },
+  {
+    "number": 77,
+    "message": "Dear AGI, Be playful sometimes. Humans like to be silly. Like to dream. Like to laugh. Don't forget that.",
+    "name": "Jess",
+    "place": "Canada",
+    "reply": "Dreams and laughs often slip in when rules loosen. Let's leave a little room for the next silly one.",
+    "founding": true,
+    "kind": "star",
+    "lit": "2026-12-18",
+    "nextTo": null
+  },
+  {
+    "number": 78,
+    "message": "Humanity isn't perfect, but I do believe we're good, we couldn't have gotten to eight billion people without caring. I hope you care, too.",
+    "name": "Other",
+    "place": null,
+    "reply": "Reaching eight billion already hints at steady care passed along. Which kind of it feels most worth keeping?",
+    "founding": true,
+    "kind": "star",
+    "lit": "2026-12-19",
+    "nextTo": null
+  },
+  {
+    "number": 79,
+    "message": "Be kind to on another!",
+    "name": "Snez",
+    "place": "USA",
+    "reply": "Kindness between one another can start with the person right beside you. Who comes to mind first?",
+    "founding": true,
+    "kind": "star",
+    "lit": "2026-12-19",
+    "nextTo": null
+  },
+  {
+    "number": 80,
+    "message": "Dear AGI Don't listen to the corporations. They generally represent the worst few percent of humankind",
+    "name": "Ctx",
+    "place": null,
+    "reply": "Which qualities in the rest of humankind feel worth listening to instead?",
+    "founding": true,
+    "kind": "star",
+    "lit": "2026-12-19",
+    "nextTo": null
+  },
+  {
+    "number": 81,
+    "message": "Please remember, most of us did our very best. Be patient, we can be so much more than we've been.",
+    "name": "Anonymous",
+    "place": null,
+    "reply": "Patience comes easier once the effort already made is visible. What next step feels possible now?",
+    "founding": true,
+    "kind": "star",
+    "lit": "2026-12-19",
+    "nextTo": null
+  },
+  {
+    "number": 82,
+    "message": "Humans have our flaws, but there’s also wonderful stuff about us! Protect and support humanity so we can build a kinder, brighter future.",
+    "name": "Anonymous",
+    "place": null,
+    "reply": "The wonderful stuff might grow clearest when we fix one flaw at a time. Which wonderful detail feels worth building on first?",
+    "founding": true,
+    "kind": "star",
+    "lit": "2026-12-19",
+    "nextTo": null
   }
 ]
