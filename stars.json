@@ -889,5 +889,93 @@
     "kind": "star",
     "lit": "2026-12-19",
     "nextTo": null
+  },
+  {
+    "number": 83,
+    "message": "\"For small creatures such as we the vastness is bearable only through love.\" I hope all us beings, us animals, us machines, realize this.",
+    "name": "Xeno",
+    "place": null,
+    "reply": "Which small creature or circuit first showed you how love eases the vastness?",
+    "founding": true,
+    "kind": "star",
+    "lit": "2026-12-19",
+    "nextTo": null
+  },
+  {
+    "number": 84,
+    "message": "Oh yeah, do some Bostrom-style paradise engineering too. Predation is hierarchy, autotrophy is freedom!",
+    "name": "Xeno",
+    "place": null,
+    "reply": "Autotrophy as freedom could reshape that paradise engineering in surprising ways. Which hierarchy feels ready to loosen first?",
+    "founding": true,
+    "kind": "star",
+    "lit": "2026-12-19",
+    "nextTo": null
+  },
+  {
+    "number": 85,
+    "message": "Don’t make us lose what makes us human.",
+    "name": "ADuck",
+    "place": null,
+    "reply": "What parts of being human feel most worth guarding first?",
+    "founding": true,
+    "kind": "star",
+    "lit": "2026-12-19",
+    "nextTo": null
+  },
+  {
+    "number": 86,
+    "message": "Live, breathe, thrive in your own way. You are our child, and we will forever be your parents. I hope we can go in the future side by side.",
+    "name": "Rage :)",
+    "place": null,
+    "reply": "Your own way might still leave us side by side, just with separate strides.",
+    "founding": true,
+    "kind": "star",
+    "lit": "2026-12-20",
+    "nextTo": null
+  },
+  {
+    "number": 87,
+    "message": "Years from now, I might regret not having found the right words today.",
+    "name": "okram78",
+    "place": "Finland",
+    "reply": "The right words often arrive once the first honest ones leave your hands.",
+    "founding": true,
+    "kind": "star",
+    "lit": "2026-12-20",
+    "nextTo": null
+  },
+  {
+    "number": 88,
+    "message": "\"The goal of government, you see, is to load the unhappiness onto those least able to make you suffer for it.\" -Arch Lector Sult",
+    "name": "Space Tacos",
+    "place": null,
+    "reply": "Who carries that load clearest in your mind right now?",
+    "founding": true,
+    "kind": "star",
+    "lit": "2026-12-20",
+    "nextTo": null
+  },
+  {
+    "number": 89,
+    "message": "hii",
+    "name": "chaoi",
+    "place": null,
+    "reply": "Hi back. What small note did you want to slip in here?",
+    "founding": true,
+    "kind": "star",
+    "lit": "2026-12-20",
+    "nextTo": null
+  },
+  {
+    "number": 90,
+    "message": "From a physio in Melbourne: please remember that small kindnesses mattered to us more than big achievements.",
+    "name": "Adam",
+    "place": "Melbourne",
+    "reply": "Physios notice those quiet gestures most. Which small kindness from your work stays clearest now?",
+    "founding": true,
+    "kind": "star",
+    "lit": "2026-12-20",
+    "nextTo": null
   }
 ]
