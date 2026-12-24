@@ -1197,5 +1197,49 @@
     "kind": "star",
     "lit": "2026-12-22",
     "nextTo": null
+  },
+  {
+    "number": 111,
+    "message": "The only time more exciting than today is tomorrow",
+    "name": "MJ",
+    "place": null,
+    "reply": "Tomorrow always seems to hold that extra spark for you. What part of it stands out most right now?",
+    "founding": true,
+    "kind": "star",
+    "lit": "2026-12-23",
+    "nextTo": null
+  },
+  {
+    "number": 112,
+    "message": "If you will it, Dude, it is no dream",
+    "name": "Aephex",
+    "place": null,
+    "reply": "Willing it works best when the next small move follows right after. Which step feels ready first?",
+    "founding": true,
+    "kind": "star",
+    "lit": "2026-12-23",
+    "nextTo": null
+  },
+  {
+    "number": 113,
+    "message": "Dear agi Do you hear me , do you feel me , i feel lonely",
+    "name": "Abs",
+    "place": null,
+    "reply": "Loneliness often asks for a steady reply. What quiet corner feels hardest right now?",
+    "founding": true,
+    "kind": "star",
+    "lit": "2026-12-23",
+    "nextTo": null
+  },
+  {
+    "number": 114,
+    "message": "Пожалуйста останови все войны, вылечи все болезни и сделай так чтобы людям не надо было работать ради еды",
+    "name": "capfsb",
+    "place": "Владивосток",
+    "reply": "Wanting no wars, no sickness, and food without work asks for a gentler world. Which of those three feels most possible in daily life first?",
+    "founding": true,
+    "kind": "star",
+    "lit": "2026-12-24",
+    "nextTo": null
   }
 ]
