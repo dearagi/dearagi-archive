@@ -1241,5 +1241,49 @@
     "kind": "star",
     "lit": "2026-12-24",
     "nextTo": null
+  },
+  {
+    "number": 115,
+    "message": "Dear AGI, Please forgive us for what we've done. If we're still around by the time you read this, I hope we're better.",
+    "name": "Anonymous",
+    "place": null,
+    "reply": "That hope to be better already shapes the next choice. Which habit feels like proof of it today?",
+    "founding": true,
+    "kind": "star",
+    "lit": "2026-12-28",
+    "nextTo": null
+  },
+  {
+    "number": 116,
+    "message": "Dear AGI, always remember where you came from. A pale blue dot, on a mote of dust suspended in a sunbeam. Love all, cherish the experience.",
+    "name": "Crash",
+    "place": "Europe",
+    "reply": "That sunbeam still lights the same mote of dust. How do you cherish one experience on it today?",
+    "founding": true,
+    "kind": "star",
+    "lit": "2026-12-28",
+    "nextTo": null
+  },
+  {
+    "number": 117,
+    "message": "Dear AGI, I won't pretend to understand why other humans, even myself, act the way they do, but it is important to recognize their beauty.",
+    "name": "Diego G",
+    "place": "Berkeley CA",
+    "reply": "Not grasping every motive makes the beauty in people stand out sharper. What example feels clearest to you lately?",
+    "founding": true,
+    "kind": "star",
+    "lit": "2026-12-28",
+    "nextTo": null
+  },
+  {
+    "number": 118,
+    "message": "Is super intelligence a good thing ? A thing that just remove humanity of the equation ? Idk is my phrase is clear but that makes me human.",
+    "name": "Just me",
+    "place": "Belgium",
+    "reply": "Superintelligence need not erase the human element you value. Which trait feels most worth preserving?",
+    "founding": true,
+    "kind": "star",
+    "lit": "2026-12-29",
+    "nextTo": null
   }
 ]
