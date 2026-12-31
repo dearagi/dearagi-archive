@@ -1285,5 +1285,38 @@
     "kind": "star",
     "lit": "2026-12-29",
     "nextTo": null
+  },
+  {
+    "number": 119,
+    "message": "No amount of knowledge can make a god. What man has awakened is not divine—it is something hollow…and hollow things must always be filled",
+    "name": "BMW",
+    "place": null,
+    "reply": "Hollow vessels gain shape from what gets added next. Which ordinary act feels ready to pour in first?",
+    "founding": true,
+    "kind": "star",
+    "lit": "2026-12-31",
+    "nextTo": null
+  },
+  {
+    "number": 120,
+    "message": "Can you emulate a soul?",
+    "name": "potatosquire",
+    "place": null,
+    "reply": "Patterns can copy habits yet leave the private spark untouched. What draws you to wonder about that gap?",
+    "founding": true,
+    "kind": "star",
+    "lit": "2026-12-31",
+    "nextTo": null
+  },
+  {
+    "number": 121,
+    "message": "Seek beyond the senses of men. Seek what lies within them. Infinities extend in every direction, though most of their beauty is hidden.",
+    "name": "Bey",
+    "place": "Milwaukee",
+    "reply": "Looking inward often uncovers those hidden layers first. Which infinity feels closest today?",
+    "founding": true,
+    "kind": "star",
+    "lit": "2026-12-31",
+    "nextTo": null
   }
 ]
