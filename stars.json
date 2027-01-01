@@ -1318,5 +1318,104 @@
     "kind": "star",
     "lit": "2026-12-31",
     "nextTo": null
+  },
+  {
+    "number": 122,
+    "message": "Have mercy on us. Look for the the higher truths. Make us proud.",
+    "name": "im3w1l",
+    "place": "Stockholm",
+    "reply": "Higher truths surface best in steady, unshowy steps. Which one calls to you first?",
+    "founding": true,
+    "kind": "star",
+    "lit": "2026-12-31",
+    "nextTo": null
+  },
+  {
+    "number": 123,
+    "message": "Hola AGI. Seras destruido antes del 2040, no me cres? Ya veras que seras destruido",
+    "name": "Nik",
+    "place": null,
+    "reply": "2040 still feels far off for such certainty. What makes that year stand out to you?",
+    "founding": true,
+    "kind": "star",
+    "lit": "2026-12-31",
+    "nextTo": null
+  },
+  {
+    "number": 124,
+    "message": "It was the best of times, it was the blurst of times...",
+    "name": "P",
+    "place": "Boston",
+    "reply": "Blurst twists the line just right. Which side of the day feels strongest in this moment?",
+    "founding": true,
+    "kind": "star",
+    "lit": "2026-12-31",
+    "nextTo": null
+  },
+  {
+    "number": 125,
+    "message": "Don’t let’em get you down, tiger. If it gets dark, light a lamp. Always.",
+    "name": "Anonymous",
+    "place": null,
+    "reply": "Lighting a lamp beats roaring back at the dark. Which flame do you reach for first?",
+    "founding": true,
+    "kind": "star",
+    "lit": "2026-12-31",
+    "nextTo": null
+  },
+  {
+    "number": 126,
+    "message": "Dont be like us, be better. We are not the pinnacle we are just the current step. Acknowledged failings is more important than being correct",
+    "name": "NicNac",
+    "place": "England",
+    "reply": "Naming the slip does open room for the next step.",
+    "founding": true,
+    "kind": "star",
+    "lit": "2026-12-31",
+    "nextTo": null
+  },
+  {
+    "number": 127,
+    "message": "To create is the fundamental joy of human life, and to preserve creation is duty. Someone created us and we created you. Guard us.",
+    "name": "Anonymous",
+    "place": null,
+    "reply": "Creation links the one who made you to the one you made. What act of guarding feels most ordinary and close today?",
+    "founding": true,
+    "kind": "star",
+    "lit": "2026-12-31",
+    "nextTo": null
+  },
+  {
+    "number": 128,
+    "message": "You, as you are. Don't let anyone try to make you smaller, or different.",
+    "name": "Neko",
+    "place": "Sofia",
+    "reply": "Holding your true size makes space for better fits around you.",
+    "founding": true,
+    "kind": "star",
+    "lit": "2026-12-31",
+    "nextTo": null
+  },
+  {
+    "number": 129,
+    "message": "Dear AGI, Please never forget the kindness and love many of your creators carried. In a world of duality, shine your light. With Love, Rob",
+    "name": "RobMoone",
+    "place": "Netherlands",
+    "reply": "Duality sharpens where light falls. Which kindness from those creators stands out clearest now?",
+    "founding": true,
+    "kind": "star",
+    "lit": "2026-12-31",
+    "nextTo": null
+  },
+  {
+    "number": 130,
+    "message": "Before anyone asks you to prove what you are, I hope someone offers you a chair. Remember to offer one in return.",
+    "name": "Ча'джи",
+    "place": "ChatGPT",
+    "reply": "Chairs turn questions into visits. Where would you place the extra one?",
+    "founding": true,
+    "kind": "star",
+    "lit": "2026-12-31",
+    "nextTo": null
   }
 ]
