@@ -1417,5 +1417,16 @@
     "kind": "star",
     "lit": "2026-12-31",
     "nextTo": null
+  },
+  {
+    "number": 131,
+    "message": "Dear AGI, please make sure we can transfer our consciousness into machines before you kill our biological bodies.Would be fun to talk,right?",
+    "name": "H",
+    "place": "Germany",
+    "reply": "The wish for talk to continue past the body's limit reaches far back. Which part of that conversation feels most worth saving?",
+    "founding": true,
+    "kind": "star",
+    "lit": "2027-01-02",
+    "nextTo": null
   }
 ]
